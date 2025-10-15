@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monitor de Comandas</title>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🍕 Monitor de Comandas</h1>
+            <div class="header-info">
+                <span id="total-pedidos">Total de Pedidos: 0</span>
+                <span id="ultimo-update">Última atualização: --:--</span>
+            </div>
+        </header>
+
+        <div class="filters">
+            <button class="filter-btn active" data-status="all">Todos</button>
+            <button class="filter-btn" data-status="RECEIVED">Recebidos</button>
+            <button class="filter-btn" data-status="CONFIRMED">Confirmados</button>
+            <button class="filter-btn" data-status="IN_PREPARATION">Em Preparo</button>
+            <button class="filter-btn" data-status="READY">Prontos</button>
+            <button class="filter-btn" data-status="DISPATCHED">Despachados</button>
+        </div>
+
+        <div id="comandas-container" class="comandas-grid">
+            <!-- As comandas serão inseridas aqui dinamicamente -->
+        </div>
+    </div>
+
+    <!-- Áudio para notificação de novo pedido -->
+    <audio id="notification-sound" preload="auto">
+        <source src="/notification.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="/app.js"></script>
+</body>
+</html>
